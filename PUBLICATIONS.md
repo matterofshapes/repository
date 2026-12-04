@@ -45,6 +45,7 @@ On arXiv, not yet published.
 | 2026 | Symmetry-breaking and local stability of a two-phase eigenvalue problem in optimal insulation | E. Cristoforoni, F. Villone | — | [arXiv:2607.07218](https://arxiv.org/abs/2607.07218) |
 | 2026 | An optimal inequality between nonlinear eigenvalues in convex sets | F. Della Pietra | — | [arXiv:2610.25162](https://arxiv.org/abs/2610.25162) |
 | 2026 | Maximization of the efficiency of the first Dirichlet eigenfunction and improved eigenvalue inequalities | F. Della Pietra | — | [arXiv:2604.22410](https://arxiv.org/abs/2604.22410) |
+| 2026 | Kohler-Jobin inequalities for the Monge-Ampère operator | F. Della Pietra, A. L. Masiello, C. Nitsch, F. Salerno, C. Trombetti | — | [arXiv:2612.05349](https://arxiv.org/abs/2612.05349) |
 | 2026 | Optimal insulation and concentration breaking for nonlinear Robin boundary value problems | F. Della Pietra, F. Oliva | To appear in *Indiana Univ. Math. J.* | [arXiv:2607.02229](https://arxiv.org/abs/2607.02229) |
 | 2026 | A reverse Faber–Krahn inequality for the Robin Laplacian with negative boundary parameter: small coupling in all dimensions | N. Gavitone, D. Krejčiřík, G. Paoli | — | [arXiv:2606.24341](https://arxiv.org/abs/2606.24341) |
 | 2026 | Spectral geometry of the magnetic p-Laplacian | D. Krejčiřík, R. Sannipoli | — | [arXiv:2609.37313](https://arxiv.org/abs/2609.37313) |
