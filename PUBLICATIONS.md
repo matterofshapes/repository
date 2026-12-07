@@ -301,6 +301,7 @@ Journal articles, proceedings and book chapters.
 | 2003 | Non-uniformly elliptic equations with natural growth in the gradient | C. Trombetti | *Potential Anal.* 18 (2003), 391–404 | [DOI](https://doi.org/10.1023/A:1021884903872) |
 | 2001 | Bounded and unbounded solutions for a class of quasi-linear elliptic problems with a quadratic gradient term | L. Boccardo, S. Segura de León, C. Trombetti | *J. Math. Pures Appl.* 80 (2001), 919–940 | [DOI](https://doi.org/10.1016/S0021-7824(01)01211-9) |
 | 2001 | Comparison results for solutions of elliptic problems via Steiner symmetrization | F. Chiacchio, V. Monetti | *Differential Integral Equations* 14 (2001), 1351–1366 | [DOI](https://doi.org/10.57262/die/1356123028) |
+| 2001 | Risultati di esistenza, regolarità e confronto per equazioni ellittiche | F. Chiacchio | *Boll. Unione Mat. Ital. Sez. A Mat. Soc. Cult. (8)* 4 (2001), 423–426 | — |
 | 2001 | Some remarks on nonlinear elliptic equations and applications to Hamilton-Jacobi equations | D. De Silva, C. Trombetti | *C. R. Acad. Sci. Paris Sér. I Math.* 333 (2001), 91–96 | [DOI](https://doi.org/10.1016/S0764-4442(01)02017-1) |
 | 2001 | Regularity of minimizers for a class of anisotropic free discontinuity problems | N. Fusco, G. Mingione, C. Trombetti | *J. Convex Anal.* 8 (2001), 349–367 | [DOI](https://doi.org/10.68381/jca08017) |
 | 2000 | Regularity for solutions of nonlinear elliptic equations with natural growth in the gradient | F. Chiacchio | *Bull. Sci. Math.* 124 (2000), 57–74 | [DOI](https://doi.org/10.1016/s0007-4497(99)00123-2) |
