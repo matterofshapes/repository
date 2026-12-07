@@ -258,7 +258,7 @@ Journal articles, proceedings and book chapters.
 | 2009 | Isoperimetric estimates for eigenfunctions of Hessian operators | N. Gavitone | *Ricerche Mat.* 58 (2009), 163–183 | [DOI](https://doi.org/10.1007/s11587-009-0058-9) |
 | 2009 | On the solutions to 1-Laplacian equation with L¹ data | A. Mercaldo, S. Segura de León, C. Trombetti | *J. Funct. Anal.* 256 (2009), 2387–2416 | [DOI](https://doi.org/10.1016/j.jfa.2008.12.025) |
 | 2008 | Traveling wave solutions of a nonlinear degenerate parabolic system from petroleum engineering | M. Bertsch, C. Nitsch | *Interfaces Free Bound.* 10 (2008), 377–398 | [DOI](https://doi.org/10.4171/ifb/194) |
-| 2008 | A note on the Serrin problem in the plane | B. Brandolini, C. Nitsch, P. Salani, C. Trombetti | *Matematiche (Catania)* 63 (2008), 83–92 | — |
+| 2008 | A note on the Serrin problem in the plane | B. Brandolini, C. Nitsch, P. Salani, C. Trombetti | *Matematiche (Catania)* 63 (2008), 83–92 | [Journal](https://lematematiche.dmi.unict.it/index.php/lematematiche/article/view/63) |
 | 2008 | On the stability of the Serrin problem | B. Brandolini, C. Nitsch, P. Salani, C. Trombetti | *J. Differential Equations* 245 (2008), 1566–1583 | [DOI](https://doi.org/10.1016/j.jde.2008.06.010) |
 | 2008 | Serrin-type overdetermined problems: an alternative proof | B. Brandolini, C. Nitsch, P. Salani, C. Trombetti | *Arch. Ration. Mech. Anal.* 190 (2008), 267–280 | [DOI](https://doi.org/10.1007/s00205-008-0119-3) |
 | 2008 | A class of degenerate elliptic equations and a Dido's problem with respect to a measure | F. Brock, F. Chiacchio, A. Mercaldo | *J. Math. Anal. Appl.* 348 (2008), 356–365 | [DOI](https://doi.org/10.1016/j.jmaa.2008.07.010) |
@@ -267,7 +267,7 @@ Journal articles, proceedings and book chapters.
 | 2008 | On the Monge-Ampère equation with boundary blow-up: existence, uniqueness and asymptotics | F. C. Cîrstea, C. Trombetti | *Calc. Var. Partial Differential Equations* 31 (2008), 167–186 | [DOI](https://doi.org/10.1007/s00526-007-0108-7) |
 | 2008 | A note on planar homeomorphisms | L. Greco, C. Sbordone, C. Trombetti | *Rend. Accad. Sci. Fis. Mat. Napoli (4)* 75 (2008), 53–59 | — |
 | 2008 | On the behaviour of the solutions to p-Laplacian equations as p goes to 1 | A. Mercaldo, S. Segura de León, C. Trombetti | *Publ. Mat.* 52 (2008), 377–411 | [DOI](https://doi.org/10.5565/PUBLMAT_52208_07) |
-| 2008 | The quantitative isoperimetric inequality for planar convex domains | C. Nitsch | *Boll. Unione Mat. Ital. (9)* 1 (2008), 573–590 | — |
+| 2008 | The quantitative isoperimetric inequality for planar convex domains | C. Nitsch | *Boll. Unione Mat. Ital. (9)* 1 (2008), 573–590 | [Mathdoc](https://geodesic.mathdoc.fr/item/BUMI_2008_9_1_3_a2) |
 | 2007 | Viscosity solutions of the Monge-Ampère equation with the right hand side in Lᵖ | A. L. Amadori, B. Brandolini, C. Trombetti | *Atti Accad. Naz. Lincei Rend. Lincei Mat. Appl.* 18 (2007), 221–233 | [DOI](https://doi.org/10.4171/rlm/491) |
 | 2007 | Isoperimetric estimates for the first eigenfunction of a class of linear elliptic problems | M. F. Betta, F. Chiacchio, A. Ferone | *Z. Angew. Math. Phys.* 58 (2007), 37–52 | [DOI](https://doi.org/10.1007/s00033-005-0044-3) |
 | 2007 | A sharp estimate of the extinction time for the mean curvature flow | B. Brandolini, M. Cicalese, C. Nitsch, C. Trombetti | *Appl. Math. Lett.* 20 (2007), 551–557 | [DOI](https://doi.org/10.1016/j.aml.2006.06.010) |
@@ -277,7 +277,7 @@ Journal articles, proceedings and book chapters.
 | 2007 | Some remarks on nonlinear elliptic problems involving Hardy potentials | B. Brandolini, F. Chiacchio, C. Trombetti | *Houston J. Math.* 33 (2007), 617–630 | — |
 | 2007 | Multiple vortices for a self-dual CP(1) Maxwell-Chern-Simons model | F. Chiacchio, T. Ricciardi | *NoDEA Nonlinear Differential Equations Appl.* 13 (2007), 563–584 | [arXiv:math/0310071](https://arxiv.org/abs/math/0310071) · [DOI](https://doi.org/10.1007/s00030-006-4024-x) |
 | 2007 | Steiner symmetrization: a weighted version of Pólya-Szegö principle | L. Esposito, C. Trombetti | *NoDEA Nonlinear Differential Equations Appl.* 14 (2007), 219–231 | [DOI](https://doi.org/10.1007/s00030-007-5025-0) |
-| 2007 | Hardy–Sobolev inequalities for Hessian integrals | N. Gavitone | *Boll. Unione Mat. Ital. Sez. B Artic. Ric. Mat. (8)* 10 (2007), 951–967 | — |
+| 2007 | Hardy–Sobolev inequalities for Hessian integrals | N. Gavitone | *Boll. Unione Mat. Ital. Sez. B Artic. Ric. Mat. (8)* 10 (2007), 951–967 | [Mathdoc](https://geodesic.mathdoc.fr/item/BUMI_2007_8_10B_3_a34) |
 | 2007 | A free boundary problem for nonlocal damage propagation in diatomites | C. Nitsch | *Internat. Ser. Numer. Math. (Free Boundary Problems)* 154 (2007), 339–349 | [DOI](https://doi.org/10.1007/978-3-7643-7719-9_33) |
 | 2006 | Nonlocal damage accumulation and fluid flow in diatomites | G. I. Barenblatt, M. Bertsch, C. Nitsch | *Commun. Appl. Math. Comput. Sci.* 1 (2006), 143–168 | [DOI](https://doi.org/10.2140/camcos.2006.1.143) |
 | 2006 | On the Lipschitz regularity for certain elliptic problems | L. Esposito, G. Mingione, C. Trombetti | *Forum Math.* 18 (2006), 263–292 | [DOI](https://doi.org/10.1515/forum.2006.016) |
@@ -290,18 +290,18 @@ Journal articles, proceedings and book chapters.
 | 2005 | An isoperimetric inequality related to Gaussian measure and applications | F. Brock, F. Chiacchio, A. Mercaldo | *Matematiche (Catania)* 60 (2005), 419–423 | — |
 | 2005 | A quantitative version of the isoperimetric inequality: the anisotropic case | L. Esposito, N. Fusco, C. Trombetti | *Ann. Sc. Norm. Super. Pisa Cl. Sci. (5)* 4 (2005), 619–651 | [DOI](https://doi.org/10.2422/2036-2145.2005.4.04) |
 | 2005 | A nonlinear parabolic system arising in damage mechanics under chemical aggression | C. Nitsch | *Nonlinear Anal.* 61 (2005), 695–713 | [DOI](https://doi.org/10.1016/j.na.2004.07.056) |
-| 2005 | On a class of Monge-Ampère type equations with lower order terms | C. Trombetti | *Boll. Unione Mat. Ital. Sez. B (8)* 8 (2005), 629–637 | — |
+| 2005 | On a class of Monge-Ampère type equations with lower order terms | C. Trombetti | *Boll. Unione Mat. Ital. Sez. B (8)* 8 (2005), 629–637 | [EuDML](https://eudml.org/doc/195237) |
 | 2004 | Comparison results for linear parabolic equations in unbounded domains via Gaussian symmetrization | F. Chiacchio | *Differential Integral Equations* 17 (2004), 241–258 | [DOI](https://doi.org/10.57262/die/1356060433) |
 | 2004 | Steiner symmetrization for an elliptic problem with lower-order terms | F. Chiacchio | *Ricerche Mat.* 53 (2004), 87–106 | — |
 | 2004 | Convex symmetrization and Pólya-Szegö inequality | L. Esposito, C. Trombetti | *Nonlinear Anal.* 56 (2004), 43–62 | [DOI](https://doi.org/10.1016/j.na.2003.07.010) |
 | 2003 | Asymptotic behaviour of solutions to p-Laplacian equation | M. Cicalese, C. Trombetti | *Asymptot. Anal.* 35 (2003), 27–40 | [DOI](https://doi.org/10.3233/ASY-2003-564) |
 | 2003 | Existence results for a class of nonlinear elliptic problems with p-growth in the gradient | N. Grenon, C. Trombetti | *Nonlinear Anal.* 52 (2003), 931–942 | [DOI](https://doi.org/10.1016/S0362-546X(02)00143-8) |
-| 2003 | A chain rule formula for the composition of a vector-valued function by a piecewise smooth function | F. Murat, C. Trombetti | *Boll. Unione Mat. Ital. Sez. B (8)* 6 (2003), 581–595 | — |
+| 2003 | A chain rule formula for the composition of a vector-valued function by a piecewise smooth function | F. Murat, C. Trombetti | *Boll. Unione Mat. Ital. Sez. B (8)* 6 (2003), 581–595 | [EuDML](https://eudml.org/doc/195023) |
 | 2003 | A numerical study of a nonlocal model of damage propagation under chemical aggression | R. Natalini, C. Nitsch, G. Pontrelli, S. Sbaraglia | *European J. Appl. Math.* 14 (2003), 447–464 | [DOI](https://doi.org/10.1017/S0956792503005205) |
 | 2003 | Non-uniformly elliptic equations with natural growth in the gradient | C. Trombetti | *Potential Anal.* 18 (2003), 391–404 | [DOI](https://doi.org/10.1023/A:1021884903872) |
 | 2001 | Bounded and unbounded solutions for a class of quasi-linear elliptic problems with a quadratic gradient term | L. Boccardo, S. Segura de León, C. Trombetti | *J. Math. Pures Appl.* 80 (2001), 919–940 | [DOI](https://doi.org/10.1016/S0021-7824(01)01211-9) |
 | 2001 | Comparison results for solutions of elliptic problems via Steiner symmetrization | F. Chiacchio, V. Monetti | *Differential Integral Equations* 14 (2001), 1351–1366 | [DOI](https://doi.org/10.57262/die/1356123028) |
-| 2001 | Risultati di esistenza, regolarità e confronto per equazioni ellittiche | F. Chiacchio | *Boll. Unione Mat. Ital. Sez. A Mat. Soc. Cult. (8)* 4 (2001), 423–426 | — |
+| 2001 | Risultati di esistenza, regolarità e confronto per equazioni ellittiche | F. Chiacchio | *Boll. Unione Mat. Ital. Sez. A Mat. Soc. Cult. (8)* 4 (2001), 423–426 | [EuDML](https://eudml.org/doc/260911) |
 | 2001 | Some remarks on nonlinear elliptic equations and applications to Hamilton-Jacobi equations | D. De Silva, C. Trombetti | *C. R. Acad. Sci. Paris Sér. I Math.* 333 (2001), 91–96 | [DOI](https://doi.org/10.1016/S0764-4442(01)02017-1) |
 | 2001 | Regularity of minimizers for a class of anisotropic free discontinuity problems | N. Fusco, G. Mingione, C. Trombetti | *J. Convex Anal.* 8 (2001), 349–367 | [DOI](https://doi.org/10.68381/jca08017) |
 | 2000 | Regularity for solutions of nonlinear elliptic equations with natural growth in the gradient | F. Chiacchio | *Bull. Sci. Math.* 124 (2000), 57–74 | [DOI](https://doi.org/10.1016/s0007-4497(99)00123-2) |
