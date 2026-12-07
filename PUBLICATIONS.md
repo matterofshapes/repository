@@ -283,12 +283,16 @@ Journal articles, proceedings and book chapters.
 | 2006 | On the Lipschitz regularity for certain elliptic problems | L. Esposito, G. Mingione, C. Trombetti | *Forum Math.* 18 (2006), 263–292 | [DOI](https://doi.org/10.1515/forum.2006.016) |
 | 2006 | A note on W¹˒¹_loc planar homeomorphisms | L. Greco, C. Sbordone, C. Trombetti | *Rend. Accad. Sci. Fis. Mat. Napoli (4)* 73 (2006), 419–421 | — |
 | 2005 | A system of degenerate parabolic nonlinear PDE's: a new free boundary problem | M. Bertsch, R. Dal Passo, C. Nitsch | *Interfaces Free Bound.* 7 (2005), 255–276 | [DOI](https://doi.org/10.4171/ifb/124) |
+| 2005 | Eigenvalue problems and Gauss measure | M. F. Betta, F. Chiacchio, A. Ferone | *Matematiche (Catania)* 60 (2005), 389–395 | — |
+| 2005 | Some properties for eigenvalues and eigenfunctions of a class of linear weighted problems | M. F. Betta, F. Chiacchio, A. Ferone | *Ricerche Mat.* 54 (2005), 491–496 | — |
 | 2005 | Hessian equations and symmetrization | B. Brandolini, C. Trombetti | *Ricerche Mat.* 54 (2005), 513–519 | — |
 | 2005 | Some remarks on the extinction time for the mean curvature flow | B. Brandolini, M. Cicalese, C. Nitsch, C. Trombetti | *Matematiche (Catania)* 60 (2005), 411–417 | — |
+| 2005 | An isoperimetric inequality related to Gaussian measure and applications | F. Brock, F. Chiacchio, A. Mercaldo | *Matematiche (Catania)* 60 (2005), 419–423 | — |
 | 2005 | A quantitative version of the isoperimetric inequality: the anisotropic case | L. Esposito, N. Fusco, C. Trombetti | *Ann. Sc. Norm. Super. Pisa Cl. Sci. (5)* 4 (2005), 619–651 | [DOI](https://doi.org/10.2422/2036-2145.2005.4.04) |
 | 2005 | A nonlinear parabolic system arising in damage mechanics under chemical aggression | C. Nitsch | *Nonlinear Anal.* 61 (2005), 695–713 | [DOI](https://doi.org/10.1016/j.na.2004.07.056) |
 | 2005 | On a class of Monge-Ampère type equations with lower order terms | C. Trombetti | *Boll. Unione Mat. Ital. Sez. B (8)* 8 (2005), 629–637 | — |
 | 2004 | Comparison results for linear parabolic equations in unbounded domains via Gaussian symmetrization | F. Chiacchio | *Differential Integral Equations* 17 (2004), 241–258 | [DOI](https://doi.org/10.57262/die/1356060433) |
+| 2004 | Steiner symmetrization for an elliptic problem with lower-order terms | F. Chiacchio | *Ricerche Mat.* 53 (2004), 87–106 | — |
 | 2004 | Convex symmetrization and Pólya-Szegö inequality | L. Esposito, C. Trombetti | *Nonlinear Anal.* 56 (2004), 43–62 | [DOI](https://doi.org/10.1016/j.na.2003.07.010) |
 | 2003 | Asymptotic behaviour of solutions to p-Laplacian equation | M. Cicalese, C. Trombetti | *Asymptot. Anal.* 35 (2003), 27–40 | [DOI](https://doi.org/10.3233/ASY-2003-564) |
 | 2003 | Existence results for a class of nonlinear elliptic problems with p-growth in the gradient | N. Grenon, C. Trombetti | *Nonlinear Anal.* 52 (2003), 931–942 | [DOI](https://doi.org/10.1016/S0362-546X(02)00143-8) |
