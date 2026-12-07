@@ -33,28 +33,30 @@ On arXiv, not yet published.
 
 | Year | Title | Authors | Details | Links |
 |---|---|---|---|---|
-| 2026 | On the buckling eigenvalue of unbounded cylinders | P. Acampora, E. Cristoforoni, C. Nitsch, C. Trombetti | — | [arXiv:2607.15981](https://arxiv.org/abs/2607.15981) |
+| 2026 | The Rogers-Shephard inequality for nonlinear eigenvalues in some particular cases | F. de Giovanni, F. Salerno | — | [arXiv:2612.07660](https://arxiv.org/abs/2612.07660) |
+| 2026 | Kohler-Jobin inequalities for the Monge-Ampère operator | F. Della Pietra, A. L. Masiello, C. Nitsch, F. Salerno, C. Trombetti | — | [arXiv:2612.05349](https://arxiv.org/abs/2612.05349) |
+| 2026 | A quantitative Talenti comparison principle for the Monge-Ampère equation | A. Porricelli, F. Salerno | — | [arXiv:2611.41435](https://arxiv.org/abs/2611.41435) |
 | 2026 | Sharp stability for the Talenti inequality | P. Acampora, J. Lamboley, I. Mazari-Fouquer | — | [arXiv:2610.31369](https://arxiv.org/abs/2610.31369) |
 | 2026 | A unified quantitative approach to Chiti and Kohler-Jobin inequalities | V. Amato, L. Barbato, E. Cristoforoni, A. L. Masiello, C. Nitsch, C. Trombetti, F. Villone | — | [arXiv:2610.31063](https://arxiv.org/abs/2610.31063) |
-| 2026 | On the effectless cut method for Laplacian eigenvalues in any dimensions | V. Amato, N. Gavitone, F. de Giovanni | — | [arXiv:2604.00976](https://arxiv.org/abs/2604.00976) |
-| 2026 | The Makai inequality in higher dimensions: qualitative and quantitative aspects | V. Amato, N. Gavitone, R. Sannipoli | — | [arXiv:2604.14000](https://arxiv.org/abs/2604.14000) |
-| 2026 | Asymptotic behavior of the first Robin eigenvalue of nonlinear operators | R. Barbato, F. Della Pietra, A. L. Masiello | — | [arXiv:2607.24488](https://arxiv.org/abs/2607.24488) |
-| 2026 | Local stability for a class of Saint-Venant type inequalities | L. Barbato, F. Salerno | — | [arXiv:2606.27031](https://arxiv.org/abs/2606.27031) |
-| 2026 | Serrin-type overdetermined problem for the p-Laplacian with Robin boundary conditions | L. Barbato, R. Molinarolo | — | [arXiv:2609.29393](https://arxiv.org/abs/2609.29393) |
-| 2026 | Sharp bounds and geometric properties of the first non trivial Steklov Neumann eigenvalue | S. Basak, G. Paoli, R. Sannipoli, S. Verma | — | [arXiv:2603.25448](https://arxiv.org/abs/2603.25448) |
-| 2026 | Weighted Dirichlet-type inequalities for the decreasing rearrangement in cylinders | F. Brock, F. Chiacchio, A. Ferone, A. Mercaldo | — | [arXiv:2604.22425](https://arxiv.org/abs/2604.22425) |
-| 2026 | A sharp Gaussian harmonic-mean inequality for Neumann eigenvalues of the Ornstein-Uhlenbeck operator | F. Chiacchio | — | [arXiv:2607.28328](https://arxiv.org/abs/2607.28328) |
-| 2026 | Kohler-Jobin inequality for *p*-Laplace operator | F. Chiacchio, V. Ferone, A. Mercaldo, J. Wang | — | [arXiv:2606.07295](https://arxiv.org/abs/2606.07295) |
-| 2026 | Symmetry-breaking and local stability of a two-phase eigenvalue problem in optimal insulation | E. Cristoforoni, F. Villone | — | [arXiv:2607.07218](https://arxiv.org/abs/2607.07218) |
-| 2026 | An optimal inequality between nonlinear eigenvalues in convex sets | F. Della Pietra | — | [arXiv:2610.25162](https://arxiv.org/abs/2610.25162) |
-| 2026 | Kohler-Jobin inequalities for the Monge-Ampère operator | F. Della Pietra, A. L. Masiello, C. Nitsch, F. Salerno, C. Trombetti | — | [arXiv:2612.05349](https://arxiv.org/abs/2612.05349) |
-| 2026 | Maximization of the efficiency of the first Dirichlet eigenfunction and improved eigenvalue inequalities | F. Della Pietra | — | [arXiv:2604.22410](https://arxiv.org/abs/2604.22410) |
-| 2026 | Optimal insulation and concentration breaking for nonlinear Robin boundary value problems | F. Della Pietra, F. Oliva | To appear in *Indiana Univ. Math. J.* | [arXiv:2607.02229](https://arxiv.org/abs/2607.02229) |
-| 2026 | A reverse Faber–Krahn inequality for the Robin Laplacian with negative boundary parameter: small coupling in all dimensions | N. Gavitone, D. Krejčiřík, G. Paoli | — | [arXiv:2606.24341](https://arxiv.org/abs/2606.24341) |
-| 2026 | Spectral geometry of the magnetic p-Laplacian | D. Krejčiřík, R. Sannipoli | — | [arXiv:2609.37313](https://arxiv.org/abs/2609.37313) |
-| 2026 | On some functionals for which the ball is a saddle shape | A. L. Masiello, G. Paoli, F. Salerno | — | [arXiv:2609.17083](https://arxiv.org/abs/2609.17083) |
 | 2026 | A quantitative Robin Faber-Krahn inequality in terms of eigenfunction distance | C. Nitsch, C. Trombetti, F. Villone | — | [arXiv:2610.28032](https://arxiv.org/abs/2610.28032) |
+| 2026 | An optimal inequality between nonlinear eigenvalues in convex sets | F. Della Pietra | — | [arXiv:2610.25162](https://arxiv.org/abs/2610.25162) |
+| 2026 | Spectral geometry of the magnetic p-Laplacian | D. Krejčiřík, R. Sannipoli | — | [arXiv:2609.37313](https://arxiv.org/abs/2609.37313) |
+| 2026 | Serrin-type overdetermined problem for the p-Laplacian with Robin boundary conditions | L. Barbato, R. Molinarolo | — | [arXiv:2609.29393](https://arxiv.org/abs/2609.29393) |
+| 2026 | On some functionals for which the ball is a saddle shape | A. L. Masiello, G. Paoli, F. Salerno | — | [arXiv:2609.17083](https://arxiv.org/abs/2609.17083) |
+| 2026 | A sharp Gaussian harmonic-mean inequality for Neumann eigenvalues of the Ornstein-Uhlenbeck operator | F. Chiacchio | — | [arXiv:2607.28328](https://arxiv.org/abs/2607.28328) |
+| 2026 | Asymptotic behavior of the first Robin eigenvalue of nonlinear operators | R. Barbato, F. Della Pietra, A. L. Masiello | — | [arXiv:2607.24488](https://arxiv.org/abs/2607.24488) |
+| 2026 | On the buckling eigenvalue of unbounded cylinders | P. Acampora, E. Cristoforoni, C. Nitsch, C. Trombetti | — | [arXiv:2607.15981](https://arxiv.org/abs/2607.15981) |
+| 2026 | Symmetry-breaking and local stability of a two-phase eigenvalue problem in optimal insulation | E. Cristoforoni, F. Villone | — | [arXiv:2607.07218](https://arxiv.org/abs/2607.07218) |
+| 2026 | Optimal insulation and concentration breaking for nonlinear Robin boundary value problems | F. Della Pietra, F. Oliva | To appear in *Indiana Univ. Math. J.* | [arXiv:2607.02229](https://arxiv.org/abs/2607.02229) |
+| 2026 | Local stability for a class of Saint-Venant type inequalities | L. Barbato, F. Salerno | — | [arXiv:2606.27031](https://arxiv.org/abs/2606.27031) |
+| 2026 | A reverse Faber–Krahn inequality for the Robin Laplacian with negative boundary parameter: small coupling in all dimensions | N. Gavitone, D. Krejčiřík, G. Paoli | — | [arXiv:2606.24341](https://arxiv.org/abs/2606.24341) |
+| 2026 | Kohler-Jobin inequality for *p*-Laplace operator | F. Chiacchio, V. Ferone, A. Mercaldo, J. Wang | — | [arXiv:2606.07295](https://arxiv.org/abs/2606.07295) |
 | 2026 | Anisotropic gradient rearrangement of BV functions and applications | G. Paoli, Y. Yang | — | [arXiv:2605.15849](https://arxiv.org/abs/2605.15849) |
+| 2026 | Weighted Dirichlet-type inequalities for the decreasing rearrangement in cylinders | F. Brock, F. Chiacchio, A. Ferone, A. Mercaldo | — | [arXiv:2604.22425](https://arxiv.org/abs/2604.22425) |
+| 2026 | Maximization of the efficiency of the first Dirichlet eigenfunction and improved eigenvalue inequalities | F. Della Pietra | — | [arXiv:2604.22410](https://arxiv.org/abs/2604.22410) |
+| 2026 | The Makai inequality in higher dimensions: qualitative and quantitative aspects | V. Amato, N. Gavitone, R. Sannipoli | — | [arXiv:2604.14000](https://arxiv.org/abs/2604.14000) |
+| 2026 | On the effectless cut method for Laplacian eigenvalues in any dimensions | V. Amato, N. Gavitone, F. de Giovanni | — | [arXiv:2604.00976](https://arxiv.org/abs/2604.00976) |
+| 2026 | Sharp bounds and geometric properties of the first non trivial Steklov Neumann eigenvalue | S. Basak, G. Paoli, R. Sannipoli, S. Verma | — | [arXiv:2603.25448](https://arxiv.org/abs/2603.25448) |
 | 2026 | Sharp lower bound for the Monge-Ampère torsion on convex sets | F. Salerno | — | [arXiv:2601.12915](https://arxiv.org/abs/2601.12915) |
 | 2025 | Remarks on the reinforcement of the spectrum of an elliptic problem with Robin boundary condition | E. Cristoforoni, F. Villone | — | [arXiv:2509.22305](https://arxiv.org/abs/2509.22305) |
 | 2025 | Hessian operators, overdetermined problems, and higher order mean curvatures: symmetry and stability results | N. Gavitone, A. L. Masiello, G. Paoli, G. Poggesi | — | [arXiv:2505.23350](https://arxiv.org/abs/2505.23350) |
