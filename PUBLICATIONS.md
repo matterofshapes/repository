@@ -33,6 +33,7 @@ On arXiv, not yet published.
 
 | Year | Title | Authors | Details | Links |
 |---|---|---|---|---|
+| 2026 | Sharpness of a lower bound for the first nonzero Neumann eigenvalue of the *p*-Laplacian | B. Brandolini, F. Chiacchio, C. Trombetti | Posted 7 December 2026 | [arXiv:2612.11469](https://arxiv.org/abs/2612.11469) |
 | 2026 | The Rogers-Shephard inequality for nonlinear eigenvalues in some particular cases | F. de Giovanni, F. Salerno | Posted 4 December 2026 | [arXiv:2612.07660](https://arxiv.org/abs/2612.07660) |
 | 2026 | Kohler-Jobin inequalities for the Monge-Ampère operator | F. Della Pietra, A. L. Masiello, C. Nitsch, F. Salerno, C. Trombetti | Posted 3 December 2026 | [arXiv:2612.05349](https://arxiv.org/abs/2612.05349) |
 | 2026 | A quantitative Talenti comparison principle for the Monge-Ampère equation | A. Porricelli, F. Salerno | Posted 30 November 2026 | [arXiv:2611.41435](https://arxiv.org/abs/2611.41435) |
