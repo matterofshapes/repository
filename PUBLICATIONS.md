@@ -73,6 +73,7 @@ Journal articles, proceedings and book chapters.
 
 | Year | Title | Authors | Details | Links |
 |---|---|---|---|---|
+| 2026 | Weighted Robin eigenvalue problems and nonlinear elliptic equations with general growth in the gradient | F. Della Pietra, G. di Blasio, G. Riey | *J. Funct. Anal.* 292 (2027), 111795 | [arXiv:2512.20192](https://arxiv.org/abs/2512.20192) · [DOI](https://doi.org/10.1016/j.jfa.2026.111795) |
 | 2026 | An improved version of a spectral inequality by Payne | P. Acampora, E. Cristoforoni, C. Nitsch, C. Trombetti | *J. Differential Equations* 461 (2026), 114138 | [arXiv:2507.08631](https://arxiv.org/abs/2507.08631) · [DOI](https://doi.org/10.1016/j.jde.2026.114138) |
 | 2026 | Estimates on the Neumann and Steklov principal eigenvalues of collapsing domains | P. Acampora, V. Amato, E. Cristoforoni | *Commun. Contemp. Math.* 28 (2026), 2550027 | [arXiv:2307.12889](https://arxiv.org/abs/2307.12889) · [DOI](https://doi.org/10.1142/S0219199725500270) |
 | 2026 | Sharp quantitative Talenti inequality in particular cases | P. Acampora, J. Lamboley | *Arch. Ration. Mech. Anal.* 250 (2026), 24 | [arXiv:2503.07337](https://arxiv.org/abs/2503.07337) · [DOI](https://doi.org/10.1007/s00205-026-02179-3) |
@@ -89,7 +90,6 @@ Journal articles, proceedings and book chapters.
 | 2026 | Isoperimetric bounds for weighted Steklov eigenvalues with radial weights | F. Brock, F. Chiacchio | To appear in *Anal. Appl. (Singap.)* | [arXiv:2510.12631](https://arxiv.org/abs/2510.12631) · [DOI](https://doi.org/10.1142/s021953052650065x) |
 | 2026 | Kohler-Jobin inequality for *p*-Laplace operator in the Gauss space | F. Chiacchio, V. Ferone, A. Mercaldo, J. Wang | *Nonlinear Anal.* 275 (2027), 114284 | [arXiv:2603.28188](https://arxiv.org/abs/2603.28188) · [DOI](https://doi.org/10.1016/j.na.2026.114284) |
 | 2026 | On the classical reinforcement problem and optimisation | E. Cristoforoni, C. Nitsch, C. Trombetti | *Nonlinear Anal.* 272 (2026), 114180 | [arXiv:2602.17331](https://arxiv.org/abs/2602.17331) · [DOI](https://doi.org/10.1016/j.na.2026.114180) |
-| 2026 | Weighted Robin eigenvalue problems and nonlinear elliptic equations with general growth in the gradient | F. Della Pietra, G. di Blasio, G. Riey | *J. Funct. Anal.* 292 (2027), 111795 | [arXiv:2512.20192](https://arxiv.org/abs/2512.20192) · [DOI](https://doi.org/10.1016/j.jfa.2026.111795) |
 | 2026 | On the Serrin's problem with Robin boundary conditions | N. Gavitone, R. Molinarolo | *Nonlinear Anal.* 268 (2026), 114081 | [arXiv:2509.24557](https://arxiv.org/abs/2509.24557) · [DOI](https://doi.org/10.1016/j.na.2026.114081) |
 | 2026 | Sharp estimates for the Laplacian torsional rigidity with negative Robin boundary conditions | N. Gavitone, D. Krejčiřík, G. Paoli | *Bull. Lond. Math. Soc.* 58 (2026), e70407 | [arXiv:2601.09559](https://arxiv.org/abs/2601.09559) · [DOI](https://doi.org/10.1112/blms.70407) |
 | 2026 | Some shape functionals for the k-Hessian equation | A. L. Masiello, F. Salerno | *Milan J. Math.* 94 (2026), 109–128 | [arXiv:2509.21313](https://arxiv.org/abs/2509.21313) · [DOI](https://doi.org/10.1007/s00032-026-00432-8) |
