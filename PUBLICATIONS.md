@@ -34,6 +34,7 @@ On arXiv, not yet published.
 
 | Year | Title | Authors | Details | Links |
 |---|---|---|---|---|
+| 2026 | A proof of the Kohler-Jobin inequality via eigenfunction rearrangement | F. Villone | Posted 15 December 2026 | [arXiv:2612.24345](https://arxiv.org/abs/2612.24345) |
 | 2026 | The square is the optimal Dirac rectangle | D. Krejčiřík, V. Lotoreichik, R. Sannipoli | Posted 14 December 2026 | [arXiv:2612.22194](https://arxiv.org/abs/2612.22194) |
 | 2026 | Reverse Faber-Krahn inequalities for the Hermite operator with negative Robin parameter | F. Chiacchio, N. Gavitone | Posted 10 December 2026 | [arXiv:2612.16562](https://arxiv.org/abs/2612.16562) |
 | 2026 | Sharpness of a lower bound for the first nonzero Neumann eigenvalue of the *p*-Laplacian | B. Brandolini, F. Chiacchio, C. Trombetti | Posted 7 December 2026 | [arXiv:2612.11469](https://arxiv.org/abs/2612.11469) |
