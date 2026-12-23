@@ -34,6 +34,9 @@ On arXiv, not yet published.
 
 | Year | Title | Authors | Details | Links |
 |---|---|---|---|---|
+| 2026 | On the monotonicity of weighted mean curvature integrals for nested convex bodies | R. Sannipoli, G. Stefani | Posted 21 December 2026 | [arXiv:2612.34554](https://arxiv.org/abs/2612.34554) |
+| 2026 | Isoperimetric inequalities for the first Robin eigenvalue with negative boundary parameter | D. Bucur, G. Dai, V. Ferone, P. Freitas, R. Laugesen, V. Lotoreichik, C. Nitsch, C. Trombetti, L. Zhao | Posted 21 December 2026 | [arXiv:2612.34539](https://arxiv.org/abs/2612.34539) |
+| 2026 | Sharp bounds for the harmonic mean of low Gaussian Neumann eigenvalues without symmetry | F. Chiacchio | Posted 21 December 2026 | [arXiv:2612.34477](https://arxiv.org/abs/2612.34477) |
 | 2026 | A proof of the Kohler-Jobin inequality via eigenfunction rearrangement | F. Villone | Posted 15 December 2026 | [arXiv:2612.24345](https://arxiv.org/abs/2612.24345) |
 | 2026 | The square is the optimal Dirac rectangle | D. Krejčiřík, V. Lotoreichik, R. Sannipoli | Posted 14 December 2026 | [arXiv:2612.22194](https://arxiv.org/abs/2612.22194) |
 | 2026 | Reverse Faber-Krahn inequalities for the Hermite operator with negative Robin parameter | F. Chiacchio, N. Gavitone | Posted 10 December 2026 | [arXiv:2612.16562](https://arxiv.org/abs/2612.16562) |
