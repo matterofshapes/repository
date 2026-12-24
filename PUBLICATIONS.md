@@ -34,6 +34,7 @@ On arXiv, not yet published.
 
 | Year | Title | Authors | Details | Links |
 |---|---|---|---|---|
+| 2026 | Quantitative inequalities for the mean-to-max ratio of the torsion function and for the Pólya functional | V. Amato, F. Della Pietra, N. Gavitone, R. Sannipoli | Posted 23 December 2026 | [arXiv:2612.39408](https://arxiv.org/abs/2612.39408) |
 | 2026 | On the monotonicity of weighted mean curvature integrals for nested convex bodies | R. Sannipoli, G. Stefani | Posted 21 December 2026 | [arXiv:2612.34554](https://arxiv.org/abs/2612.34554) |
 | 2026 | Isoperimetric inequalities for the first Robin eigenvalue with negative boundary parameter | D. Bucur, G. Dai, V. Ferone, P. Freitas, R. Laugesen, V. Lotoreichik, C. Nitsch, C. Trombetti, L. Zhao | Posted 21 December 2026 | [arXiv:2612.34539](https://arxiv.org/abs/2612.34539) |
 | 2026 | Sharp bounds for the harmonic mean of low Gaussian Neumann eigenvalues without symmetry | F. Chiacchio | Posted 21 December 2026 | [arXiv:2612.34477](https://arxiv.org/abs/2612.34477) |
